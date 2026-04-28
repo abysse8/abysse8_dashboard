@@ -1,0 +1,27 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NBIRTH",
+  "type": "object",
+  "required": ["node_id", "device_type", "firmware_version", "metrics", "commands", "capabilities", "timestamp"],
+  "properties": {
+    "node_id":           { "type": "string" },
+    "device_type":       { "type": "string" },
+    "firmware_version":  { "type": "string" },
+    "ip":                { "type": "string" },
+    "metrics": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "unit", "datatype"],
+        "properties": {
+          "name":     { "type": "string" },
+          "unit":     { "type": "string" },
+          "datatype": { "type": "string", "enum": ["int", "float", "bool", "string"] }
+        }
+      }
+    },
+    "commands":      { "type": "array", "items": { "type": "string" } },
+    "capabilities":  { "type": "array", "items": { "type": "string" } },
+    "timestamp":     { "type": "string", "format": "date-time" }
+  }
+}

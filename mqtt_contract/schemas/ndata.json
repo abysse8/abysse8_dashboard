@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NDATA",
+  "type": "object",
+  "required": ["node_id", "timestamp", "metrics"],
+  "properties": {
+    "node_id":   { "type": "string" },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "metrics":   { "type": "object", "additionalProperties": true }
+  }
+}

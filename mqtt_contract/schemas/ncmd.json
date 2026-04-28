@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "NCMD",
+  "type": "object",
+  "required": ["command"],
+  "properties": {
+    "command":    { "type": "string" },
+    "params":     { "type": "object", "additionalProperties": true },
+    "request_id": { "type": "string" }
+  }
+}
