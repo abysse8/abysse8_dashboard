@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "device_id": { "type": "string" },
+    "message_type": { "const": "heartbeat" },
+    "uptime_ms": { "type": "integer" },
+    "rssi": { "type": "integer" }
+  },
+  "required": ["device_id", "message_type", "uptime_ms", "rssi"]
+}

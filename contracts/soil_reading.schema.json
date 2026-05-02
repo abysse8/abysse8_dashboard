@@ -1,0 +1,13 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "device_id": { "type": "string" },
+    "message_type": { "const": "soil_reading" },
+    "bed_id": { "type": "string" },
+    "channel": { "type": "integer" },
+    "moisture_raw": { "type": "integer" },
+    "moisture_percent": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "uptime_ms": { "type": "integer" }
+  },
+  "required": ["device_id", "message_type", "bed_id", "channel", "m

@@ -1,0 +1,29 @@
+devices:
+  soil_monitor:
+    id: soil-monitor-01
+topics:
+  status: "devices/{device_id}/status"
+  heartbeat: "devices/{device_id}/heartbeat"
+  soil_reading: "growroom/soil/{bed_id}/reading"
+payloads:
+  status:
+    type: "text"
+    allowed:
+      - "online"
+      - "offline"
+  heartbeat:
+    type: "json"
+    required:
+      - device_id
+      - message_type
+      - uptime_ms
+      - rssi
+  soil_reading:
+    type: "json"
+    required:
+      - device_id
+      - message_type
+      - bed_id
+      - moisture_raw
+      - moisture_percent
+      - uptime_ms

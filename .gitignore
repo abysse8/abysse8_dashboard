@@ -6,3 +6,50 @@ build/
 .env.local
 *.log
 .vite/
+tools/passwd
+secrets.h
+soil_readings.log
+data/*.db
+data/*.db-wal
+data/*.db-shm
+
+.venv/
+__pycache__/
+*.pyc
+data/*.db
+*.log
+.env
+.env.*
+
+secrets.h
+**/secrets.h
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# PlatformIO
+.pio/
+**/.pio/
+**/.pioenvs/
+**/.piolibdeps/
+
+# Local data
+data/*.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Secrets
+.env
+.env.*
+secrets.h
+**/secrets.h
+
+# Logs
+*.log
